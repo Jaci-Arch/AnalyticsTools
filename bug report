@@ -1,42 +1,45 @@
-**Project**: Jaci-Arch/AnalyticsTools
+**Description**:
 
-**Description**: This bug report identifies several issues within the Jaci-Arch/AnalyticsTools project that negatively impact user experience and functionality.
+The page at [BioInformaticsHub](https://bioinformatics-hub.com) titled "Creating a new file in BioInformaticsHub" exhibits several issues that hinder user experience and functionality.
 
-**Steps to Reproduce**:
 
-1. Access the Jaci-Arch/AnalyticsTools project on GitHub.
-2. Navigate to the desired Analytics Tool.
-3. Interact with the tool and observe the following issues:
+**1. Missing "Skip to content" link**:
 
-**Issues**:
+* The page lacks a prominent "Skip to content" link, making it difficult for users with screen readers or keyboard navigation to skip directly to the main content.
 
-1. **Navigation Menu Issues**:
-    * The "Navigation Menu" header is not properly styled and appears in an awkward position, making it difficult to navigate the project.
-    * The "Jaci-Arch" and "BioInformaticsHub" links within the navigation menu are not clearly separated, causing confusion for users.
-    * The search bar within the navigation menu is not visible on smaller screens, limiting accessibility.
 
-2. **File Editing Interface Issues**:
-    * The "Cancel changes" button is missing from the file editing interface, making it difficult for users to revert their changes without submitting them.
-    * The "Indent mode" and "Indent size" options within the file editing interface are missing, which limits the user's ability to customize their code formatting.
-    * The "Line wrap mode" option within the file editing interface is missing, which makes it difficult to view long lines of code.
-    * The "Preview" button is missing, making it difficult to verify the changes before submitting them.
+**2. Navigation Menu issues**:
 
-3. **General Issues**:
-    * The page lacks a prominent "Skip to content" link, making it difficult for users with screen readers or keyboard navigation to skip directly to the main content.
-    * The "Latest commit" and "History" sections are not clearly labeled, making it difficult to understand the project's version control and changes.
+* The "Navigation Menu" header is not properly styled and appears in an awkward position.
+* The "Jaci-Arch" and "BioInformaticsHub" links within the navigation menu are not clearly separated, causing confusion for users.
+* The search bar within the navigation menu is not visible on smaller screens, limiting accessibility.
 
-**Expected Behavior**:
 
-* The navigation menu should be properly styled and easy to use.
-* The file editing interface should provide all necessary features and options.
-* The page should be accessible to users with disabilities.
-* The project's version control and changes should be clearly labeled and understandable.
+**3. Missing "Cancel changes" button**:
 
-**Additional Information**:
+* The "Cancel changes" button is missing from the file editing interface, making it difficult for users to revert their changes without submitting them.
 
-* The issues were observed on a desktop browser.
-* The issues may also affect other devices and browsers.
 
-**Conclusion**:
+**4. Missing "Indent mode" and "Indent size" options**:
 
-The Jaci-Arch/AnalyticsTools project has several usability issues that need to be addressed. Improving the navigation menu, file editing interface, and overall accessibility will enhance the user experience and make the project more user-friendly.
+* The "Indent mode" and "Indent size" options within the file editing interface are missing, which limits the user's ability to customize their code formatting.
+
+
+**5. Missing "Line wrap mode" option**:
+
+* The "Line wrap mode" option within the file editing interface is missing, which makes it difficult to view long lines of code.
+
+
+**6. Missing "Preview" button**:
+
+* The "Preview" button within the file editing interface is missing, which makes it difficult for users to view the changes they have made before submitting them.
+
+
+**7. Missing file content placeholder**:
+
+* The placeholder text "Enter file contents here" is displayed instead of a text editor, making it difficult for users to create new files.
+
+
+**8. Missing keyboard navigation support**:
+
+* The page does not provide proper keyboard navigation support, making it difficult for users with disabilities to interact with the page.
